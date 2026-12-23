@@ -27,6 +27,9 @@ ${indent}  <span class="exp__org">${esc(r.org)}</span>
 ${indent}  <span class="exp__note">${esc(r.note)}</span>
 ${indent}</li>`;
 
+  // A bare year reads "2026 to now"; anything else ("Launching early 2027") shows as written
+  const sinceText = (s) => (/^\d{4}$/.test(String(s).trim()) ? `${String(s).trim()} to now` : String(s));
+
   function render(c) {
     // Company names in the hero intro link to their sections
     const companies = [];
@@ -58,7 +61,7 @@ ${indent}</li>`;
 
     if (c.metzee) {
       const m = c.metzee;
-      if (m.since) html('.metzee__body > .label', `<span class="label__dot"></span>The company · Founder · ${esc(m.since)} to now`);
+      if (m.since) html('.metzee__body > .label', `<span class="label__dot"></span>The company · Founder · ${esc(sinceText(m.since))}`);
       if (m.lede) {
         const lede = esc(m.lede);
         const hi = m.highlight && esc(m.highlight);
@@ -77,7 +80,7 @@ ${indent}</li>`;
     if (venture && f?.lede) {
       const name = f.name || 'Fyolio';
       document.querySelectorAll('[data-venture-name]').forEach((el) => { el.textContent = name; });
-      text('[data-venture-label]', `The company · ${f.role || 'Founder'}${f.since ? ` · ${f.since} to now` : ''}`);
+      text('[data-venture-label]', `The company · ${f.role || 'Founder'}${f.since ? ` · ${sinceText(f.since)}` : ''}`);
       const lede = esc(f.lede);
       const hi = f.highlight && esc(f.highlight);
       html('[data-venture-lede]', hi && lede.includes(hi) ? lede.replace(hi, `<span class="iri">${hi}</span>`) : lede);

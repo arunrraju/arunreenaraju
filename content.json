@@ -1,12 +1,12 @@
 {
   "hero": {
     "intro": [
-      "Founder of Metzee.",
+      "Founder of Metzee and Fyolio.",
       "Based in India."
     ],
-    "role": "Founder, Metzee",
+    "role": "Founder, Metzee & Fyolio",
     "based": "India",
-    "focus": "Live commerce",
+    "focus": "Live commerce, portfolios",
     "status": "Building"
   },
   "portrait": {
@@ -15,11 +15,11 @@
     "caption": "Autumn 2026"
   },
   "about": {
-    "bio": "I'm Arun. I build products that feel inevitable once they exist. Right now that means Metzee, a live-auction marketplace where anyone in India can go live, sell and ship in real time. Before that, I spent years in digital marketing, building websites and growing brands through search and social, and earned a Master's in GIS at Sheffield Hallam University. I care about craft, speed and the small details people feel before they notice.",
+    "bio": "I'm Arun. I build products that feel inevitable once they exist. Right now that means two companies: Metzee, a live-auction marketplace where anyone in India can go live, sell and ship in real time, and Fyolio, which turns a CV, LinkedIn or GitHub into a portfolio website in about 60 seconds. Before that, I spent years in digital marketing, building websites and growing brands through search and social, and earned a Master's in GIS at Sheffield Hallam University. I care about craft, speed and the small details people feel before they notice.",
     "facts": [
       {
         "label": "Founder of",
-        "value": "Metzee"
+        "value": "Metzee, Fyolio"
       },
       {
         "label": "Previously",
@@ -36,7 +36,7 @@
     ]
   },
   "metzee": {
-    "since": "[Year]",
+    "since": "Launching early 2027",
     "lede": "Metzee is a live-auction marketplace built for India. Buyers bid, pay and track delivery without ever leaving the stream.",
     "highlight": "live-auction marketplace",
     "cards": [
@@ -55,17 +55,39 @@
     ],
     "url": "https://metzee.com/"
   },
+  "fyolio": {
+    "name": "Fyolio",
+    "role": "Founder",
+    "since": "Live since October 2026",
+    "lede": "Fyolio turns your CV, LinkedIn or GitHub into a high-end portfolio website in about 60 seconds. No coding, no designer.",
+    "highlight": "high-end portfolio website",
+    "cards": [
+      {
+        "title": "3000+ designs",
+        "text": "Tuned for every profession, from developers to makeup artists."
+      },
+      {
+        "title": "Edit anything, anytime",
+        "text": "A full visual editor, before and after publishing, on desktop or phone."
+      },
+      {
+        "title": "Free to start",
+        "text": "Publish on yourname.fyolio.com, or connect your own domain on a paid plan."
+      }
+    ],
+    "url": "https://fyolio.com"
+  },
   "work": [
     {
       "title": "Metzee",
       "description": "India's live-auction marketplace. Go live, run auctions, and let buyers bid, pay and track in one stream.",
       "tags": [
-        "Now",
+        "Launching 2027",
         "Founder",
         "Live commerce"
       ],
       "letter": "M",
-      "summary": "Metzee is a live-auction marketplace built for India. Sellers broadcast live shows and run auctions in real time, while buyers bid, pay and track delivery without ever leaving the stream. Anyone can sell: resellers, wholesalers, manufacturers and collectors. It runs as a web app and a native Android app, built from one codebase.",
+      "summary": "Metzee is a live-auction marketplace built for India. Sellers broadcast live shows and run auctions in real time, while buyers bid, pay and track delivery without ever leaving the stream. Anyone can sell: resellers, wholesalers, manufacturers and collectors. It runs as a web app and a native Android app, built from one codebase. It is under construction now and launches in early 2027.",
       "role": "Founder",
       "stats": [
         {
@@ -124,6 +146,48 @@
         {
           "label": "Visit metzee.com",
           "url": "https://metzee.com/"
+        }
+      ]
+    },
+    {
+      "title": "Fyolio",
+      "description": "Turn a CV, LinkedIn or GitHub into a high-end portfolio website in about 60 seconds.",
+      "tags": [
+        "Live",
+        "Founder",
+        "Portfolio builder"
+      ],
+      "letter": "F",
+      "role": "Founder",
+      "summary": "Fyolio turns a CV, LinkedIn profile or GitHub account into a high-end portfolio website in about 60 seconds. It's for professionals, freelancers, creators and students who want to show their work online without coding or hiring a designer. There are 3000+ designs tuned for every profession, from developers to makeup artists, and a full visual editor that works before and after publishing, on desktop or phone. It's free to start on yourname.fyolio.com, and a paid plan connects your own domain. It runs in the browser and has been live since October 2026.",
+      "stats": [
+        {
+          "value": "60s",
+          "label": "From CV, LinkedIn or GitHub to a live site"
+        },
+        {
+          "value": "3000+",
+          "label": "Designs tuned for every profession"
+        },
+        {
+          "value": "Free",
+          "label": "To start, on yourname.fyolio.com"
+        }
+      ],
+      "shots": [],
+      "demo": "",
+      "quotes_title": "In my words",
+      "quotes": [
+        {
+          "name": "ARUN",
+          "role": "Founder",
+          "text": "Your work deserves more than a PDF."
+        }
+      ],
+      "links": [
+        {
+          "label": "Visit fyolio.com",
+          "url": "https://fyolio.com"
         }
       ]
     },
@@ -1396,10 +1460,16 @@
   ],
   "experience": [
     {
-      "when": "[2024] — Now",
+      "when": "Launching 2027",
       "role": "Founder",
       "org": "Metzee",
-      "note": "Building India's live-auction marketplace, on web and native Android."
+      "note": "Building India's live-auction marketplace, on web and native Android. Launching in early 2027."
+    },
+    {
+      "when": "2026 — Now",
+      "role": "Founder",
+      "org": "Fyolio",
+      "note": "Turns a CV, LinkedIn or GitHub into a portfolio website in about 60 seconds. Live since October 2026."
     },
     {
       "when": "2025 — 2026",
