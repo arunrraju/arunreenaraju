@@ -62,6 +62,7 @@
     <nav class="nav__links" aria-label="Primary">
       <a href="#about">About</a>
       <a href="#metzee">Metzee</a>
+      <a href="#fyolio" data-venture-nav hidden>Fyolio</a>
       <a href="#work">Work</a>
       <a href="#gallery">Gallery</a>
       <a href="#experience">Experience</a>
@@ -184,6 +185,21 @@
           Visit Metzee <span aria-hidden="true">↗</span>
         </a>
       </div>
+      </div>
+    </section>
+
+    <!-- ───────────── FYOLIO (second venture; content.js shows it once content.json has a fyolio lede) ───────────── -->
+    <section class="venture" id="fyolio" aria-labelledby="fyolio-h" data-venture hidden>
+      <div class="venture__head wrap">
+        <p class="label mono"><span class="label__dot"></span><span data-venture-label>The company · Founder</span></p>
+        <h2 class="venture__word" id="fyolio-h" data-venture-name>Fyolio</h2>
+      </div>
+      <div class="venture__body wrap">
+        <p class="metzee__lede" data-venture-lede></p>
+        <div class="metzee__grid" data-venture-cards></div>
+        <a class="pill pill--iri" href="#fyolio" target="_blank" rel="noopener" data-magnetic data-cursor="Visit" data-venture-link hidden>
+          Visit <span data-venture-name>Fyolio</span> <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </section>
 

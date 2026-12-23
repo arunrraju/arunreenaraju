@@ -726,6 +726,7 @@
   }
 
   const metzee = $('.metzee');
+  const ventureWord = $('[data-venture]:not([hidden]) .venture__word');
   const mScene = metzee && $('.metzee__scene', metzee);
   const mOrb = metzee && $('.metzee__orb', metzee);
   const work = $('.work');
@@ -788,6 +789,10 @@
       metzee.style.setProperty('--veil', (0.66 * clamp((s - vh * 0.45) / (vh * 0.65))).toFixed(3));
       metzee.classList.toggle('is-zoom', z > 0.02);
     }
+    if (ventureWord && !reduceMotion) {
+      const r = ventureWord.getBoundingClientRect();
+      ventureWord.style.setProperty('--fill', clamp((vh - r.top) / (vh * 0.8)).toFixed(3));
+    }
     if (nav) {
       const y = scrollY;
       const solid = y > heroEl.offsetHeight - 80;
@@ -810,7 +815,7 @@
   addEventListener('resize', onScroll);
 
   /* ───────────── Reveal on scroll ───────────── */
-  const revealTargets = $$('.gallery__head, .gallery__item, .about .label, .facts__item, .metzee__body > *, .metzee__card, .work__head, .exp .label, .exp__row, .kit, .contact__body > *');
+  const revealTargets = $$('.gallery__head, .gallery__item, .about .label, .facts__item, .metzee__body > *, .metzee__card, .venture__body > *, .work__head, .exp .label, .exp__row, .kit, .contact__body > *');
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -10% 0px' });
@@ -1043,6 +1048,7 @@
   const commands = [
     { label: 'About', hint: 'Section', run: go('#about') },
     { label: 'Metzee', hint: 'Section', run: go('#metzee') },
+    ...($('[data-venture]:not([hidden])') ? [{ label: $('.venture__word').textContent, hint: 'Section', run: go('#fyolio') }] : []),
     { label: 'Selected work', hint: 'Section', run: go('#work') },
     { label: 'Gallery', hint: 'Section', run: go('#gallery') },
     { label: 'Experience', hint: 'Section', run: go('#experience') },
