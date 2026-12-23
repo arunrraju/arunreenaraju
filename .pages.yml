@@ -45,7 +45,26 @@ content:
         label: Metzee
         type: object
         fields:
-          - { name: since, label: Founded (year), type: string }
+          - { name: since, label: "Since (a year like 2026, or text like \"Launching early 2027\")", type: string }
+          - { name: lede, label: Intro sentence, type: text }
+          - { name: highlight, label: Words to highlight, type: string, description: "Must appear in the intro sentence exactly" }
+          - name: cards
+            label: Cards
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+          - { name: url, label: Website, type: string }
+
+      - name: fyolio
+        label: Fyolio
+        type: object
+        description: "Your second company. The section stays hidden until it has an intro sentence."
+        fields:
+          - { name: name, label: Company name, type: string }
+          - { name: role, label: Your role, type: string, description: "e.g. Founder" }
+          - { name: since, label: "Since (a year like 2026, or text like \"Launching early 2027\")", type: string }
           - { name: lede, label: Intro sentence, type: text }
           - { name: highlight, label: Words to highlight, type: string, description: "Must appear in the intro sentence exactly" }
           - name: cards

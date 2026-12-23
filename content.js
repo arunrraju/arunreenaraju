@@ -27,12 +27,18 @@ ${indent}  <span class="exp__org">${esc(r.org)}</span>
 ${indent}  <span class="exp__note">${esc(r.note)}</span>
 ${indent}</li>`;
 
+  // A bare year reads "2026 to now"; anything else ("Launching early 2027") shows as written
+  const sinceText = (s) => (/^\d{4}$/.test(String(s).trim()) ? `${String(s).trim()} to now` : String(s));
+
   function render(c) {
-    const company = c.metzee?.url ? 'Metzee' : '';
+    // Company names in the hero intro link to their sections
+    const companies = [];
+    if (c.metzee?.url) companies.push(['Metzee', '#metzee']);
+    if (c.fyolio?.lede) companies.push([c.fyolio.name || 'Fyolio', '#fyolio']);
 
     if (c.hero) {
       const h = c.hero;
-      const linkCompany = (line) => esc(line).replace(company || '\0', `<a class="iri" href="#metzee">${company}</a>`);
+      const linkCompany = (line) => companies.reduce((out, [name, href]) => out.replace(esc(name), `<a class="iri" href="${href}">${esc(name)}</a>`), esc(line));
       if (list(h.intro).length) html('.hero__intro', list(h.intro).map((l) => `<span class="split">${linkCompany(l)}</span>`).join(''));
       const idx = [['Role', h.role], ['Based', h.based], ['Focus', h.focus]].filter(([, v]) => v)
         .map(([k, v]) => `<li><span>${k}</span><span>${esc(v)}</span></li>`);
@@ -55,7 +61,7 @@ ${indent}</li>`;
 
     if (c.metzee) {
       const m = c.metzee;
-      if (m.since) html('.metzee__body > .label', `<span class="label__dot"></span>The company · Founder · ${esc(m.since)} to now`);
+      if (m.since) html('.metzee__body > .label', `<span class="label__dot"></span>The company · Founder · ${esc(sinceText(m.since))}`);
       if (m.lede) {
         const lede = esc(m.lede);
         const hi = m.highlight && esc(m.highlight);
@@ -66,6 +72,24 @@ ${indent}</li>`;
       }
       const visit = $('.metzee__body .pill');
       if (visit && m.url) visit.href = m.url;
+    }
+
+    // Second venture: hidden until it has a lede, so nothing half-written ever shows
+    const f = c.fyolio;
+    const venture = $('[data-venture]');
+    if (venture && f?.lede) {
+      const name = f.name || 'Fyolio';
+      document.querySelectorAll('[data-venture-name]').forEach((el) => { el.textContent = name; });
+      text('[data-venture-label]', `The company · ${f.role || 'Founder'}${f.since ? ` · ${sinceText(f.since)}` : ''}`);
+      const lede = esc(f.lede);
+      const hi = f.highlight && esc(f.highlight);
+      html('[data-venture-lede]', hi && lede.includes(hi) ? lede.replace(hi, `<span class="iri">${hi}</span>`) : lede);
+      html('[data-venture-cards]', list(f.cards).map((k) => `<article class="metzee__card"><h3 class="mono">${esc(k.title)}</h3><p>${esc(k.text)}</p></article>`).join(''));
+      const link = $('[data-venture-link]');
+      if (link && f.url) { link.href = f.url; link.hidden = false; }
+      venture.hidden = false;
+      const navLink = $('[data-venture-nav]');
+      if (navLink) { navLink.textContent = name; navLink.hidden = false; }
     }
 
     if (list(c.work).length) {

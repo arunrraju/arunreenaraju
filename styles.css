@@ -253,6 +253,24 @@ body::after {
 .pill--iri { border: 0; color: #07090c; background: linear-gradient(100deg, #b9d3ff, #e2c6ff 45%, #ffd2b8); }
 .pill--iri::before { background: var(--fg); }
 
+/* ───────────── Second venture ───────────── */
+.venture { position: relative; padding-block: clamp(60px, 8vw, 120px) clamp(100px, 14vw, 200px); overflow: hidden; }
+.venture[hidden] { display: none; }
+.venture__head { display: grid; gap: clamp(12px, 2vw, 24px); }
+/* The name is an outline that fills with colour as it scrolls across the screen */
+.venture__word {
+  margin: 0 0 -.14em; padding-bottom: .14em; width: fit-content; font-family: var(--display); font-weight: 800; font-stretch: 75%;
+  font-size: clamp(96px, 22vw, 400px); line-height: .82; letter-spacing: -0.01em;
+  color: transparent; -webkit-text-stroke: 1.5px color-mix(in srgb, var(--fg) calc((1 - var(--fill, 0)) * 45%), transparent);
+  background: var(--iri) no-repeat; background-size: calc(var(--fill, 0) * 100%) 100%;
+  -webkit-background-clip: text; background-clip: text;
+  transform: translateX(calc((1 - var(--fill, 0)) * 6vw));
+}
+.venture__body { display: grid; gap: clamp(28px, 4vw, 48px); padding-top: clamp(28px, 4vw, 56px); }
+.venture__body .pill { justify-self: start; }
+.venture__body .pill[hidden], .venture__body .metzee__grid:empty { display: none; }
+@media (prefers-reduced-motion: reduce) { .venture__word { --fill: 1; transform: none; } }
+
 /* ───────────── Work ───────────── */
 .work { position: relative; height: var(--work-h, auto); }
 .work__sticky { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: clamp(24px, 4vh, 48px); }

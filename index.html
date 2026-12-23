@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Arun Reena Raju</title>
   <meta name="claude:viewport-fit-sides" content="cover">
-  <meta name="description" content="Arun Reena Raju, founder of Metzee, the live-auction marketplace built for India. Portfolio, work and contact.">
+  <meta name="description" content="Arun Reena Raju, founder of Metzee, the live-auction marketplace built for India, and Fyolio, which turns a CV into a portfolio website in 60 seconds. Portfolio, work and contact.">
   <meta name="author" content="Arun Reena Raju">
   <link rel="canonical" href="https://arunreenaraju.com/">
   <meta name="theme-color" content="#07090c">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arunreenaraju.com/">
   <meta property="og:title" content="Arun Reena Raju">
-  <meta property="og:description" content="Founder of Metzee, the live-auction marketplace built for India.">
+  <meta property="og:description" content="Founder of Metzee, the live-auction marketplace built for India, and Fyolio, the 60-second portfolio builder.">
   <meta property="og:image" content="https://arunreenaraju.com/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -35,7 +35,10 @@
     "name": "Arun Reena Raju",
     "url": "https://arunreenaraju.com/",
     "jobTitle": "Founder",
-    "worksFor": { "@type": "Organization", "name": "Metzee", "url": "https://metzee.com/" },
+    "worksFor": [
+      { "@type": "Organization", "name": "Metzee", "url": "https://metzee.com/" },
+      { "@type": "Organization", "name": "Fyolio", "url": "https://fyolio.com" }
+    ],
     "address": { "@type": "PostalAddress", "addressCountry": "IN" },
     "sameAs": ["https://www.linkedin.com/in/arun-r-raju/", "https://github.com/arunrraju"]
   }
@@ -62,6 +65,7 @@
     <nav class="nav__links" aria-label="Primary">
       <a href="#about">About</a>
       <a href="#metzee">Metzee</a>
+      <a href="#fyolio" data-venture-nav hidden>Fyolio</a>
       <a href="#work">Work</a>
       <a href="#gallery">Gallery</a>
       <a href="#experience">Experience</a>
@@ -89,13 +93,13 @@
       <div class="hero__inner">
         <div class="hero__meta">
                     <p class="hero__intro">
-            <span class="split">Founder of <a class="iri" href="#metzee">Metzee</a>.</span>
+            <span class="split">Founder of <a class="iri" href="#metzee">Metzee</a> and Fyolio.</span>
             <span class="split">Based in India.</span>
           </p>
           <ul class="hero__index mono" role="list">
-            <li><span>Role</span><span>Founder, Metzee</span></li>
+            <li><span>Role</span><span>Founder, Metzee &amp; Fyolio</span></li>
             <li><span>Based</span><span>India</span></li>
-            <li><span>Focus</span><span>Live commerce</span></li>
+            <li><span>Focus</span><span>Live commerce, portfolios</span></li>
             <li><span>Status</span><span><i class="pulse" aria-hidden="true"></i>Building</span></li>
           </ul>
         </div>
@@ -131,8 +135,10 @@
       <h2 class="label mono" id="about-h"><span class="label__dot"></span>About</h2>
       <p class="about__statement" data-scrub-words>
         I'm Arun. I build products that feel inevitable once they exist.
-        Right now that means Metzee, a live-auction marketplace where
-        anyone in India can go live, sell and ship in real time.
+        Right now that means two companies: Metzee, a live-auction marketplace
+        where anyone in India can go live, sell and ship in real time, and
+        Fyolio, which turns a CV, LinkedIn or GitHub into a portfolio website
+        in about 60 seconds.
         Before that, I spent years in digital marketing, building websites
         and growing brands through search and social, and earned a
         Master's in GIS at Sheffield Hallam University. I care about craft,
@@ -140,7 +146,7 @@
       </p>
 
       <dl class="facts">
-        <div class="facts__item"><dt class="mono">Founder of</dt><dd>Metzee</dd></div>
+        <div class="facts__item"><dt class="mono">Founder of</dt><dd>Metzee, Fyolio</dd></div>
         <div class="facts__item"><dt class="mono">Previously</dt><dd>Alionbot, Ecoshop</dd></div>
         <div class="facts__item"><dt class="mono">Studied</dt><dd>MSc GIS, Sheffield Hallam University</dd></div>
         <div class="facts__item"><dt class="mono">Based in</dt><dd>India</dd></div>
@@ -161,7 +167,7 @@
         <div class="metzee__spacer" aria-hidden="true"></div>
 
       <div class="metzee__body wrap">
-        <p class="label mono"><span class="label__dot"></span>The company · Founder · [Year] to now</p>
+        <p class="label mono"><span class="label__dot"></span>The company · Founder · Launching early 2027</p>
         <p class="metzee__lede">
           Metzee is a <span class="iri">live-auction marketplace</span> built for India.
           Buyers bid, pay and track delivery without ever leaving the stream.
@@ -187,6 +193,21 @@
       </div>
     </section>
 
+    <!-- ───────────── FYOLIO (second venture; content.js shows it once content.json has a fyolio lede) ───────────── -->
+    <section class="venture" id="fyolio" aria-labelledby="fyolio-h" data-venture hidden>
+      <div class="venture__head wrap">
+        <p class="label mono"><span class="label__dot"></span><span data-venture-label>The company · Founder</span></p>
+        <h2 class="venture__word" id="fyolio-h" data-venture-name>Fyolio</h2>
+      </div>
+      <div class="venture__body wrap">
+        <p class="metzee__lede" data-venture-lede></p>
+        <div class="metzee__grid" data-venture-cards></div>
+        <a class="pill pill--iri" href="#fyolio" target="_blank" rel="noopener" data-magnetic data-cursor="Visit" data-venture-link hidden>
+          Visit <span data-venture-name>Fyolio</span> <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
     <!-- ───────────── WORK (pinned horizontal scroll on desktop) ───────────── -->
     <section class="work" id="work" aria-labelledby="work-h">
       <div class="work__sticky">
@@ -202,7 +223,7 @@
               <div class="card__meta">
                 <h3 class="card__title">Metzee</h3>
                 <p class="card__desc">India's live-auction marketplace. Go live, run auctions, and let buyers bid, pay and track in one stream.</p>
-                <p class="card__tags mono"><span>Now</span><span>Founder</span><span>Live commerce</span></p>
+                <p class="card__tags mono"><span>Launching 2027</span><span>Founder</span><span>Live commerce</span></p>
               </div>
             </a>
           </li>
@@ -308,10 +329,16 @@
       <h2 class="label mono" id="exp-h"><span class="label__dot"></span>Experience</h2>
       <ol class="exp__list" role="list">
         <li class="exp__row">
-          <span class="exp__when mono">[2024] — Now</span>
+          <span class="exp__when mono">Launching 2027</span>
           <span class="exp__role">Founder</span>
           <span class="exp__org">Metzee</span>
-          <span class="exp__note">Building India's live-auction marketplace, on web and native Android.</span>
+          <span class="exp__note">Building India's live-auction marketplace, on web and native Android. Launching in early 2027.</span>
+        </li>
+        <li class="exp__row">
+          <span class="exp__when mono">2026 — Now</span>
+          <span class="exp__role">Founder</span>
+          <span class="exp__org">Fyolio</span>
+          <span class="exp__note">Turns a CV, LinkedIn or GitHub into a portfolio website in about 60 seconds. Live since October 2026.</span>
         </li>
         <li class="exp__row">
           <span class="exp__when mono">2025 — Now</span>
