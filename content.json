@@ -174,7 +174,40 @@
           "label": "To start, on yourname.fyolio.com"
         }
       ],
-      "shots": [],
+      "shots": [
+        {
+          "image": "assets/photos/work/fyolio-1-landing.jpg",
+          "caption": "Landing page: fyolio.com on web and mobile"
+        },
+        {
+          "image": "assets/photos/work/fyolio-2-designs.jpg",
+          "caption": "Designs: thousands of looks, every one editable"
+        },
+        {
+          "image": "assets/photos/work/fyolio-3-pick.jpg",
+          "caption": "Pick a look: best matches for your profession first"
+        },
+        {
+          "image": "assets/photos/work/fyolio-4-details.jpg",
+          "caption": "Your details: an About written from your CV"
+        },
+        {
+          "image": "assets/photos/work/fyolio-5-ready.jpg",
+          "caption": "Ready: publish free, keep editing or add a domain"
+        },
+        {
+          "image": "assets/photos/work/fyolio-6-editor.jpg",
+          "caption": "Editor: change anything, on desktop or phone"
+        },
+        {
+          "image": "assets/photos/work/fyolio-7-portfolio.jpg",
+          "caption": "The result: a finished portfolio, live"
+        },
+        {
+          "image": "assets/photos/work/fyolio-8-pricing.jpg",
+          "caption": "Pricing: build free, pay only when you publish"
+        }
+      ],
       "demo": "",
       "quotes_title": "In my words",
       "quotes": [
